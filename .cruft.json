@@ -1,6 +1,6 @@
 {
   "template": "https://github.com/Naim-dev/mlops-project-template.git",
-  "commit": "b28d7b6cbda670ed6da931a5a361032d6a390b39",
+  "commit": "8f60106f7656402b3e75c37d70e0570b3da0abbb",
   "checkout": null,
   "context": {
     "cookiecutter": {
@@ -13,7 +13,7 @@
       "version": "0.1.0",
       "description": "Reusable MLOps project",
       "_template": "https://github.com/Naim-dev/mlops-project-template.git",
-      "_commit": "b28d7b6cbda670ed6da931a5a361032d6a390b39"
+      "_commit": "8f60106f7656402b3e75c37d70e0570b3da0abbb"
     }
   },
   "directory": null
