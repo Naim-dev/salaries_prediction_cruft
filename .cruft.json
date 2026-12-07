@@ -1,0 +1,20 @@
+{
+  "template": "https://github.com/Naim-dev/mlops-project-template.git",
+  "commit": "b28d7b6cbda670ed6da931a5a361032d6a390b39",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "project_name": "Salaries Prediction Cruft",
+      "project_slug": "salaries_prediction_cruft",
+      "package_name": "salaries_prediction_cruft",
+      "author_name": "Naim-dev",
+      "author_email": "na.freiha25@gmail.com",
+      "python_version": "3.11",
+      "version": "0.1.0",
+      "description": "Reusable MLOps project",
+      "_template": "https://github.com/Naim-dev/mlops-project-template.git",
+      "_commit": "b28d7b6cbda670ed6da931a5a361032d6a390b39"
+    }
+  },
+  "directory": null
+}
